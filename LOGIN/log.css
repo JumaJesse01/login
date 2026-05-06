@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#container {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+    margin-top: 0;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.4);
+    background-color: #f8f9ff;
+}
+
+input::placeholder {
+    color: #999;
+}
+
+/* Buttons */
+button {
+    padding: 12px 30px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 150px;
+}
+
+button:first-of-type {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+button:first-of-type:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(102, 126, 234, 0.4);
+}
+
+button:first-of-type:active {
+    transform: translateY(0);
+}
+
+button:last-of-type {
+    background: #f0f0f0;
+    color: #333;
+    border: 2px solid #e0e0e0;
+}
+
+button:last-of-type:hover {
+    background: #e0e0e0;
+    border-color: #667eea;
+    transform: translateY(-2px);
+}
+
+button:last-of-type:active {
+    transform: translateY(0);
+}
+
+/* Feedback message */
+#feedback {
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    display: none;
+    margin-top: 15px;
+    animation: slideIn 0.3s ease-out;
+}
+
+#feedback:not(:empty) {
+    display: block;
+}
+
+#feedback.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 2px solid #c3e6cb;
+}
+
+#feedback.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 2px solid #f5c6cb;
+}
+
+#feedback.info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 2px solid #bee5eb;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
